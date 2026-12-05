@@ -1,28 +1,10 @@
-# Rust / Cargo build output (2.4G cache — never commit)
-/target/
-**/*.rs.bk
-*.pdb
-
-# 构建脚本中间产物
-/dist/
-*.o
-
-# 临时评估报告
-analysis-report.md
-
-# TLS 测试密钥（私钥绝不上传）
-server.crt
-server.key
-
-# 编辑器 / 系统
-.idea/
-.vscode/
-*.swp
-.DS_Store
-
-# 测试输出
+target/
+dist/
+build/
+bin/
+obj/
+*.log
+/requests-go
 *.test
-*.out
-
-# 注意：libs_dist/ 下的分发二进制（CLI / .so / libcurl-impersonate）
-# 是本仓库的交付物（80+ 语言 wrapper 从这里拷贝），必须跟踪，不要在此忽略。
+coverage.out
+.worktrees/
